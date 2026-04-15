@@ -37,5 +37,14 @@ int main () {
   printf("Pontos Turisticos:");
   scanf("%d", &PontosTuristicos);
 
+  printf("\n=== Carta Número 01 ===\n");
+  printf("Estado: %c\n", Estado);
+  printf("Codigo: %s\n", Codigocarta);
+  printf("Cidade: %s", Nomecidade);
+  printf("Populacao: %d\n", Populaçao);
+  printf("Area: %.2f km2\n", AreaKm2);
+  printf("PIB: %.2f\n", PIB);
+  printf("Pontos Turisticos: %d\n", PontosTuristicos);
+
   return 0;
 }
