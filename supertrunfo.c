@@ -1,8 +1,27 @@
 #include <stdio.h>
 #include <string.h>
 
+struct Carta {
+  char estado;
+  char codigo[10];
+  char NomeCidade[100];
+
+  unsigned long int populacao;
+  int PontosTuristicos;
+
+  float AreaKm2;
+  float PIB;
+
+  float Densidade;
+  float PIBPerCapita;
+  float SuperPoder;
+
+};
+
 int main () {
 
+  struct Carta carta1, carta2;
+  
   char Estado;
   char Codigocarta[10];
   char Nomecidade[100];
