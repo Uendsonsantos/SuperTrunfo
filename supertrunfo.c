@@ -44,7 +44,7 @@ int main () {
   Densidade01 = AreaKm2 != 0 ? (float)Populacao / AreaKm2 : 0;
   PIBPerCapita01 = Populacao != 0 ? PIB / Populacao : 0;
 
-SuperPoder01 = (float)Populacao + AreaKm2 + PIB + PontosTuristicos + PIBPerCapita01 + (Densidade01 != 0 ? 1 / Densidade01 : 0);
+  SuperPoder01 = (float)Populacao + AreaKm2 + PIB + PontosTuristicos + PIBPerCapita01 + (Densidade01 != 0 ? 1 / Densidade01 : 0);
 
   printf("\n=== Carta Número 01 ===\n");
   printf("Estado: %c\n", Estado);
